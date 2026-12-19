@@ -84,7 +84,30 @@
   var closeBtn = document.querySelector('.modal-close');
   if (closeBtn) closeBtn.addEventListener('click', closeModal);
   if (modal) modal.addEventListener('click', function (e) { if (e.target === modal) closeModal(); });
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeModal(); });
+
+  /* image lightbox for brand gallery */
+  var imgModal = document.getElementById('imageModal');
+  var imgBig = imgModal ? imgModal.querySelector('img') : null;
+  function closeImg() {
+    if (!imgModal || !imgBig) return;
+    imgBig.removeAttribute('src');
+    imgModal.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  document.querySelectorAll('.gal-item').forEach(function (item) {
+    item.addEventListener('click', function () {
+      if (!imgModal || !imgBig) return;
+      var thumb = item.querySelector('img');
+      imgBig.src = item.getAttribute('data-full') || (thumb ? thumb.src : '');
+      imgBig.alt = thumb ? thumb.alt : '';
+      imgModal.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    });
+  });
+  var imgClose = imgModal ? imgModal.querySelector('.modal-close') : null;
+  if (imgClose) imgClose.addEventListener('click', closeImg);
+  if (imgModal) imgModal.addEventListener('click', function (e) { if (e.target === imgModal) closeImg(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { closeModal(); closeImg(); } });
 
   /* inquiry form — static site: builds a ready-to-send inquiry summary */
   var form = document.getElementById('inquiryForm');
