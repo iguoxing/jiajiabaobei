@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 460" width="320" height="460" role="img" aria-label="Product line illustration">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#fceef4"/><stop offset="1" stop-color="#fff7fa"/>
+  </linearGradient>
+  <linearGradient id="bottle" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#ffffff"/><stop offset=".55" stop-color="#f7fbfd"/><stop offset="1" stop-color="#e3eef2"/>
+  </linearGradient>
+  <linearGradient id="label" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#d96b95"/><stop offset="1" stop-color="#ab3f6b"/>
+  </linearGradient>
+</defs>
+<rect width="320" height="460" fill="url(#bg)"/>
+<!-- soft bubbles -->
+<circle cx="40" cy="60" r="42" fill="#fff" opacity=".38"/>
+<circle cx="286" cy="132" r="26" fill="#fff" opacity=".32"/>
+<circle cx="268" cy="410" r="56" fill="#d96b95" opacity=".07"/>
+<circle cx="48" cy="352" r="30" fill="#d96b95" opacity=".06"/>
+<circle cx="278" cy="228" r="7" fill="#d96b95" opacity=".18"/>
+<circle cx="34" cy="250" r="5" fill="#d96b95" opacity=".14"/>
+<!-- category badge -->
+<circle cx="160" cy="82" r="48" fill="#fff" opacity=".9"/>
+<circle cx="160" cy="82" r="48" fill="none" stroke="#d96b95" stroke-width="1.6" opacity=".25"/>
+<g transform="translate(160 82) scale(.86) translate(-160 -82)"><g fill="#d96b95">
+<ellipse cx="160" cy="105" rx="20" ry="15"/>
+<ellipse cx="128" cy="86" rx="9" ry="12" transform="rotate(-18 128 86)"/>
+<ellipse cx="150" cy="72" rx="9" ry="12" transform="rotate(-6 150 72)"/>
+<ellipse cx="174" cy="72" rx="9" ry="12" transform="rotate(6 174 72)"/>
+<ellipse cx="194" cy="86" rx="9" ry="12" transform="rotate(18 194 86)"/></g></g>
+<!-- product -->
+
+  <!-- nozzle -->
+  <path d="M148 168h34v18h-34z" fill="#dfe9ee"/>
+  <path d="M182 166h30a7 7 0 0 1 7 7v9h-37z" fill="#cfdde4"/>
+  <rect x="150" y="184" width="30" height="16" rx="3" fill="#e8f0f4"/>
+  <path d="M212 178h16" stroke="#ab3f6b" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+  <!-- bottle body -->
+  <rect x="104" y="198" width="112" height="208" rx="26" fill="url(#bottle)"/>
+  <rect x="104" y="198" width="112" height="208" rx="26" fill="none" stroke="#d7e5ea" stroke-width="2"/>
+  <!-- shoulder highlight -->
+  <path d="M118 214c8-9 18-12 30-12" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".85"/>
+  <!-- label -->
+  <rect x="104" y="262" width="112" height="104" rx="8" fill="url(#label)"/>
+  <rect x="104" y="262" width="112" height="104" rx="8" fill="none" stroke="#fff" stroke-width="1.4" opacity=".4"/>
+  <circle cx="160" cy="300" r="15" fill="none" stroke="#fff" stroke-width="2.6" opacity=".9"/>
+  <path d="M160 291c5 7 9 11 9 16a9 9 0 0 1-18 0c0-5 4-9 9-16z" fill="#fff" opacity=".92"/>
+  <path d="M132 334h56M140 346h40" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+  <rect x="124" y="378" width="72" height="6" rx="3" fill="#fff" opacity=".45"/>
+
+<!-- baseline -->
+<path d="M0 428c54-16 106 14 160 0s106-16 160 0v32H0z" fill="#d96b95" opacity=".09"/>
+<circle cx="146" cy="438" r="3" fill="#d96b95" opacity=".35"/>
+<circle cx="160" cy="438" r="3" fill="#d96b95" opacity=".55"/>
+<circle cx="174" cy="438" r="3" fill="#d96b95" opacity=".35"/>
+</svg>

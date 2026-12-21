@@ -343,8 +343,8 @@ td small{display:block;color:var(--muted);font-size:11.5px;margin-top:3px}
 .line-card{display:grid;grid-template-columns:210px 1fr;background:#fff;border:1px solid var(--line);border-top:3px solid var(--lc,var(--teal));border-radius:20px;overflow:hidden;box-shadow:var(--shadow-sm);transition:transform .25s,box-shadow .25s}
 .line-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
 .line-media{position:relative;background:var(--lc-soft,#eaf6f9);overflow:hidden}
-.line-media img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
-.line-card:hover .line-media img{transform:scale(1.05)}
+.line-media img{width:100%;height:100%;object-fit:contain;display:block;transition:transform .5s}
+.line-card:hover .line-media img{transform:scale(1.03)}
 .line-tag{position:absolute;left:12px;top:12px;background:rgba(255,255,255,.94);color:var(--lc,var(--teal-dark));font-size:11.5px;font-weight:700;padding:4px 10px;border-radius:999px;box-shadow:0 2px 8px rgba(0,0,0,.08)}
 .line-body{padding:20px 22px;display:flex;flex-direction:column}
 .line-body h3{font-size:19px;line-height:1.3}
