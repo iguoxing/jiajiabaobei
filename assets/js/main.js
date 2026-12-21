@@ -94,7 +94,7 @@
     imgModal.classList.remove('open');
     document.body.style.overflow = '';
   }
-  document.querySelectorAll('.gal-item').forEach(function (item) {
+  document.querySelectorAll('[data-full]').forEach(function (item) {
     item.addEventListener('click', function () {
       if (!imgModal || !imgBig) return;
       var thumb = item.querySelector('img');
@@ -108,6 +108,28 @@
   if (imgClose) imgClose.addEventListener('click', closeImg);
   if (imgModal) imgModal.addEventListener('click', function (e) { if (e.target === imgModal) closeImg(); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { closeModal(); closeImg(); } });
+
+  /* product gallery filter */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  function applyGalleryFilter(cat) {
+    filterBtns.forEach(function (b) {
+      b.classList.toggle('active', (b.getAttribute('data-filter') || 'all') === cat);
+    });
+    document.querySelectorAll('.gallery-grid .gal-item').forEach(function (it) {
+      it.classList.toggle('hide', cat !== 'all' && it.getAttribute('data-cat') !== cat);
+    });
+    document.querySelectorAll('.gallery-grid .gal-note').forEach(function (n) {
+      n.classList.toggle('hide', cat !== 'all');
+    });
+  }
+  filterBtns.forEach(function (b) {
+    b.addEventListener('click', function () { applyGalleryFilter(b.getAttribute('data-filter') || 'all'); });
+  });
+  document.querySelectorAll('[data-gallery-filter]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      applyGalleryFilter(a.getAttribute('data-gallery-filter') || 'all');
+    });
+  });
 
   /* inquiry form — static site: builds a ready-to-send inquiry summary */
   var form = document.getElementById('inquiryForm');

@@ -337,3 +337,81 @@ td small{display:block;color:var(--muted);font-size:11.5px;margin-top:3px}
   .flow-arrow{transform:rotate(90deg)}
   .sec-head{margin-bottom:34px}
 }
+
+/* ---------- v5: product lines ---------- */
+.line-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.line-card{display:grid;grid-template-columns:210px 1fr;background:#fff;border:1px solid var(--line);border-top:3px solid var(--lc,var(--teal));border-radius:20px;overflow:hidden;box-shadow:var(--shadow-sm);transition:transform .25s,box-shadow .25s}
+.line-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.line-media{position:relative;background:var(--lc-soft,#eaf6f9);overflow:hidden}
+.line-media img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.line-card:hover .line-media img{transform:scale(1.05)}
+.line-tag{position:absolute;left:12px;top:12px;background:rgba(255,255,255,.94);color:var(--lc,var(--teal-dark));font-size:11.5px;font-weight:700;padding:4px 10px;border-radius:999px;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.line-body{padding:20px 22px;display:flex;flex-direction:column}
+.line-body h3{font-size:19px;line-height:1.3}
+.line-body .en-name{font-size:10.5px;letter-spacing:1.1px;color:var(--muted);margin:4px 0 10px}
+.line-body p{font-size:13px;color:var(--ink-2);line-height:1.72;margin-bottom:10px}
+.line-body .spec-mini{margin:0 0 14px;font-size:12.5px}
+.line-body .spec-mini li{padding:5px 0}
+.line-links{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto}
+.line-cta{background:linear-gradient(135deg,#0e2a3b,#07556a);color:#fff;border-radius:20px;padding:28px;display:flex;flex-direction:column;justify-content:center;gap:10px}
+.line-cta h3{font-size:22px;line-height:1.35;color:#fff}
+.line-cta p{font-size:13px;color:#b9d7e0;line-height:1.75}
+.line-cta .btn-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+.line-cta .btn-ghost{color:#fff;border-color:rgba(255,255,255,.4)}
+.line-cta .btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff}
+.line-note{margin-top:22px;background:#fff;border:1px dashed #bfe3ec;border-radius:14px;padding:16px 20px;font-size:13px;color:var(--ink-2)}
+.line-note a{color:var(--teal-dark);font-weight:700;text-decoration:underline}
+
+/* ---------- v5: gallery filter ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:-20px 0 28px}
+.filter-btn{border:1px solid var(--line);background:#fff;color:var(--ink-2);font-size:13px;font-weight:600;padding:8px 16px;border-radius:999px;cursor:pointer;transition:all .2s;font-family:inherit}
+.filter-btn:hover{border-color:var(--teal);color:var(--teal-dark)}
+.filter-btn.active{background:var(--teal);border-color:var(--teal);color:#fff;box-shadow:0 6px 16px rgba(0,140,160,.22)}
+.filter-btn small{font-size:11px;opacity:.72;margin-left:4px}
+.gal-item.fit img{object-fit:contain;background:#eaf6f9}
+.gal-item.hide,.gal-note.hide{display:none}
+
+/* ---------- v5: brochure ---------- */
+.brochure-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.brochure-page{margin:0;position:relative;border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);cursor:zoom-in;background:#fff}
+.brochure-page img{width:100%;height:auto;display:block;transition:transform .5s}
+.brochure-page:hover img{transform:scale(1.02)}
+.brochure-page figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 18px 12px;color:#fff;font-size:13px;font-weight:700;background:linear-gradient(transparent,rgba(6,42,56,.85))}
+.brochure-about{background:#fff;border-left:4px solid var(--teal);border-radius:12px;padding:18px 22px;margin-top:22px;font-size:14px;color:var(--ink-2);line-height:1.8;box-shadow:var(--shadow-sm)}
+.brochure-about b{color:var(--ink)}
+.brochure-points{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:18px}
+.bp{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;box-shadow:var(--shadow-sm)}
+.bp b{display:block;color:var(--teal-dark);font-size:20px;letter-spacing:-.3px;margin-bottom:4px}
+.bp span{font-size:12.5px;color:var(--ink-2);line-height:1.65;display:block}
+.brochure-cta{display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-top:20px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 22px;font-size:13.5px;color:var(--ink-2)}
+.brochure-cta .btn-row{display:flex;gap:10px;flex-wrap:wrap}
+
+/* ---------- v5: dealers ---------- */
+.tier-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:24px}
+.tier{background:#fff;border:1px solid var(--line);border-top:3px solid var(--teal);border-radius:14px;padding:18px 20px;box-shadow:var(--shadow-sm)}
+.tier span{font-size:11px;letter-spacing:1.4px;color:var(--muted);text-transform:uppercase}
+.tier b{display:block;font-size:20px;margin:6px 0 4px;color:var(--ink)}
+.tier p{font-size:12.5px;color:var(--ink-2)}
+.dealer-table table{min-width:980px}
+.dealer-table th{white-space:nowrap}
+.dealer-table td,.dealer-table th{vertical-align:middle;padding:13px 12px}
+.dealer-table td.d-retail{color:var(--muted);font-weight:500}
+.dealer-table th:nth-child(5){color:#fff;opacity:.82}
+.dealer-table td.d-tier,.dealer-table th:nth-child(n+6){background:var(--teal-light);color:var(--teal-dark);font-weight:700}
+.dealer-table td.dealer-brand{font-weight:800;color:var(--teal-dark);text-align:center;font-size:15px;letter-spacing:1px;background:#fff;width:96px;min-width:96px}
+.dealer-table td.d-name{font-weight:700;color:var(--ink);min-width:168px}
+.dealer-table td.d-pack,.dealer-table td.d-chl{white-space:nowrap}
+.dealer-foot{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-top:16px}
+.dealer-foot p{font-size:12.5px;color:var(--muted);max-width:780px;line-height:1.8}
+
+@media(max-width:1000px){
+  .line-grid{grid-template-columns:1fr}
+  .brochure-points{grid-template-columns:repeat(2,1fr)}
+  .brochure-grid{grid-template-columns:1fr}
+}
+@media(max-width:760px){
+  .line-card{grid-template-columns:1fr}
+  .line-media img{aspect-ratio:1/1}
+  .brochure-points,.tier-grid{grid-template-columns:1fr}
+  .line-cta{padding:24px}
+}
